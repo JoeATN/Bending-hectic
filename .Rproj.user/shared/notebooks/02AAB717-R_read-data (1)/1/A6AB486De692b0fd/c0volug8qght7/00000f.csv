@@ -1,0 +1,5 @@
+"0","library(here)
+psa_data <- read_txt(here(""psa.txt""))
+"
+"2","Error in read_txt(here(""psa.txt"")) : could not find function ""read_txt""
+"
